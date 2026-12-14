@@ -1,0 +1,16 @@
+# Build output
+bin/
+obj/
+
+# Test results and coverage
+TestResults/
+coverage*.xml
+*.coverage
+
+# IDE and OS files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
